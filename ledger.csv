@@ -1,1 +1,2 @@
 signal_id,utc_timestamp,league,home,away,minute,score,market,line,min_odds,stake_units,status,pnl_units,settled_at_utc,published_hash,settled_hash
+PB00001,2026-12-17T21:32:44Z,🇪🇺 UEFA Europa Conference League,Gent,Brann,70,2-0,OVER,2.5,1.50,1.0,PENDING,0.0000,,b7c5439916dc323d1c83d95ab6d03f1ccb5d318f1c64432b773430777a9609ba,
