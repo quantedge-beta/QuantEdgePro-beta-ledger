@@ -14,7 +14,7 @@ Signals are written here the moment they are posted and are never edited or remo
 | Net units | +0.00u |
 | Max drawdown | 0.00u |
 
-Updated 2026-12-17 07:21 UTC · 0 events · last hash `-`
+Updated 2026-12-17 07:23 UTC · 0 events · last hash `-`
 
 ## Files
 
