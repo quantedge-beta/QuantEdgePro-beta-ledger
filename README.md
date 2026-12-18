@@ -5,16 +5,16 @@ Signals are written here the moment they are posted and are never edited or remo
 
 | Metric | Value |
 |---|---|
-| Signals | 2 |
+| Signals | 3 |
 | Settled | 2 |
-| Pending | 0 |
+| Pending | 1 |
 | Wins / Losses / Void | 0 / 2 / 0 |
 | Win rate | 0.0% |
 | ROI (flat 1u) | -100.0% |
 | Net units | −2.00u |
 | Max drawdown | 2.00u |
 
-Updated 2026-12-18 08:49 UTC · 4 events · last hash `57bdc293e7de631296cef863684a7b244a16c59ac8b907debd08d2220ad86d96`
+Updated 2026-12-18 10:15 UTC · 5 events · last hash `b369a548de0ac06ab1809912077cf1f0a28ebbabc630314476c8f6b8e136b056`
 
 ## Files
 
